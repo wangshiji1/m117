@@ -1,0 +1,18 @@
+{
+  "name": "data-analysis-platform",
+  "version": "1.0.0",
+  "description": "Spark+MySQL+Vue+ECharts 数据分析平台",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm --prefix frontend install && pip install -r backend/spark/requirements.txt && pip install -r backend/api/requirements.txt",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:api": "python backend/api/app.py",
+    "dev:spark": "python backend/spark/user_behavior_analyzer.py",
+    "generate:data": "python backend/spark/generate_sample_data.py",
+    "init:db": "mysql -u root -p < database/schema.sql",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "keywords": ["spark", "vue", "echarts", "data-analysis"],
+  "author": "",
+  "license": "MIT"
+}
